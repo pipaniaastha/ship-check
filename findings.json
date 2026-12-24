@@ -1,0 +1,172 @@
+{
+  "checkedAt": "2026-12-24T06:52:35.082Z",
+  "pages": [
+    "https://ctaio.dev/en/ai-roi/",
+    "https://ctaio.dev/en/ai-roi/calculator/",
+    "https://ctaio.dev/en/",
+    "https://ctaio.dev/en/agentic-ai/hermes-agent-setup/",
+    "https://ctaio.dev/en/ai-certifications/openai-certification/",
+    "https://ctaio.dev/en/ai-infrastructure/largest-ai-data-centers/",
+    "https://ctaio.dev/en/ai-roi/frontier-model-access-cost/",
+    "https://ctaio.dev/en/ai-team-design/center-of-excellence/",
+    "https://ctaio.dev/en/ai/education/conferences/ai-marketing/",
+    "https://ctaio.dev/en/c-suite/chief-digital-officer-vs-chief-transformation-officer/",
+    "https://ctaio.dev/en/chief-ai-officer/ai-readiness-audit/",
+    "https://ctaio.dev/en/cto-management/first-90-days/",
+    "https://ctaio.dev/en/fractional-cto/cost/",
+    "https://ctaio.dev/en/guides/technical-debt-ai-era/",
+    "https://ctaio.dev/en/job-portals/best-for-startups/",
+    "https://ctaio.dev/en/jobs/hybrid/",
+    "https://ctaio.dev/en/labs/agentic-orchestration/compare/langsmith-vs-helicone-vs-phoenix-vs-langfuse/",
+    "https://ctaio.dev/en/labs/my-ai-clone/voice-cloning/",
+    "https://ctaio.dev/en/operating-model/",
+    "https://ctaio.dev/en/salary/amazon-agi-salary/",
+    "https://ctaio.dev/en/salary/head-of-engineering-salary/",
+    "https://ctaio.dev/en/second-brain/second-brain-method-ai/"
+  ],
+  "skipped": [],
+  "findings": [
+    {
+      "url": "https://ctaio.dev/en/ai-roi/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "The cost model is wrong. Tool licenses are 10\\u201320% of real cost. Inference at scale, integration,",
+      "fix": "Show the real character: “The cost model is wrong. Tool licenses are 10–20% of real cost. Inference at scale, integration,”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 1
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "Productivity gains \\u2260 ROI. A developer who writes code 40% faster does not ship",
+      "fix": "Show the real character: “Productivity gains ≠ ROI. A developer who writes code 40% faster does not ship”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 2
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "Why most enterprise AI doesn\\u2019t pay back",
+      "fix": "Show the real character: “Why most enterprise AI doesn’t pay back”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 3
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "and the use case turned out to need accuracy the model can\\u2019t reliably hit. Nobody updates the business case. The",
+      "fix": "Show the real character: “and the use case turned out to need accuracy the model can’t reliably hit. Nobody updates the business case. The”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 4
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "without anyone noticing. Together they account for the 3\\u20135x cost underestimate we see in field data.",
+      "fix": "Show the real character: “without anyone noticing. Together they account for the 3–5x cost underestimate we see in field data.”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 5
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "Adoption rate (0\\u20131)",
+      "fix": "Show the real character: “Adoption rate (0–1)”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 6
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "Default 60%. Developer tools often hit 75\\u201385%; general knowledge workers 35\\u201360%.",
+      "fix": "Show the real character: “Default 60%. Developer tools often hit 75–85%; general knowledge workers 35–60%.”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 7
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "Productivity capture rate (0\\u20131)",
+      "fix": "Show the real character: “Productivity capture rate (0–1)”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 8
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "Payback period \\u2014",
+      "fix": "Show the real character: “Payback period —”",
+      "count": 1,
+      "falseAlarm": true,
+      "id": 9
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Raw escape code",
+      "severity": "High",
+      "text": "above runs. Use them to sense-check whether your scenario\\u2019s output is in a plausible range. They also work as the",
+      "fix": "Show the real character: “above runs. Use them to sense-check whether your scenario’s output is in a plausible range. They also work as the”",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 10
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Internal note",
+      "severity": "Medium",
+      "text": "output is in a plausible range. They also work as the SEO-indexable fallback when JavaScript is disabled.",
+      "fix": "Remove the note, or reword it for readers.",
+      "count": 1,
+      "falseAlarm": false,
+      "id": 11
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Grammar",
+      "severity": "Low",
+      "text": "1 months",
+      "fix": "Use the singular: “1 month”",
+      "count": 3,
+      "falseAlarm": false,
+      "id": 12
+    },
+    {
+      "url": "https://ctaio.dev/en/guides/technical-debt-ai-era/",
+      "type": "Internal note",
+      "severity": "Medium",
+      "text": "correct one because the sprint was ending. Someone wrote a TODO comment and never came back. The debt is intentional (we",
+      "fix": "Remove the note, or reword it for readers.",
+      "count": 1,
+      "falseAlarm": true,
+      "id": 13
+    },
+    {
+      "url": "https://ctaio.dev/en/ai-roi/calculator/",
+      "type": "Found by hand",
+      "severity": "Medium",
+      "text": "These salary reports are built on firsthand hiring experience",
+      "why": "This author bio is about salary reports, but the page is an AI ROI calculator.",
+      "fix": "Use the author bio from the AI ROI guide.",
+      "count": 1,
+      "falseAlarm": false,
+      "manual": true,
+      "id": 14
+    }
+  ]
+}

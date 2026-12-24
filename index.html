@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ship Check report</title>
+<meta name="description" content="Small mistakes found on live web pages, with a suggested fix for each.">
+<style>
+:root { color-scheme: dark; --bg: #0b1730; --panel: #13233f; --line: #2a3d60; --text: #edf2fb; --soft: #afbdd6; --orange: #ff9340; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { margin: 0 0 8px; font-size: 2.2rem; line-height: 1.15; }
+p { margin: 0; color: var(--soft); max-width: 62ch; }
+a { color: var(--orange); overflow-wrap: anywhere; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+.totals { display: flex; flex-wrap: wrap; gap: 12px 48px; margin: 28px 0 32px; }
+.totals div { display: flex; flex-direction: column-reverse; }
+.totals dt { color: var(--soft); }
+.totals dd { margin: 0; font-size: 3rem; font-weight: 700; line-height: 1.1; color: var(--orange); }
+table { width: 100%; border-collapse: collapse; background: var(--panel); }
+th, td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-size: .9rem; }
+td { overflow-wrap: anywhere; }
+td:first-child { width: 24%; } td:nth-child(2) { width: 36%; }
+q { quotes: none; font-family: ui-monospace, Consolas, monospace; font-size: .92rem; }
+small { display: block; margin-top: 4px; color: var(--soft); }
+.sev { font-weight: 700; } .high { color: var(--orange); } .medium { color: #ffd08a; } .low { color: var(--soft); }
+details { margin-top: 28px; } summary { cursor: pointer; } li { margin: 4px 0; }
+.note { margin-top: 28px; font-size: .92rem; }
+@media (max-width: 700px) {
+  h1 { font-size: 1.8rem; }
+  table, tbody, tr, td { display: block; width: auto !important; }
+  thead { position: absolute; clip-path: inset(50%); height: 1px; overflow: hidden; }
+  table { background: none; }
+  tr { background: var(--panel); margin-bottom: 14px; padding: 8px 0; border-radius: 8px; }
+  td { border: 0; padding: 6px 16px; }
+  td::before { content: attr(data-label); display: block; color: var(--soft); font-size: .82rem; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Ship Check</h1>
+<p>Good pages pick up little mistakes on the way out the door. Here is what we spotted, and how to tidy each one up.</p>
+<dl class="totals">
+<div><dt>pages checked</dt><dd>22</dd></div>
+<div><dt>issues found</dt><dd>12</dd></div>
+<div><dt>pages need a fix</dt><dd>2</dd></div>
+</dl>
+<table>
+<thead><tr><th>Page</th><th>Exact text</th><th>Suggested fix</th><th>Severity</th></tr></thead>
+<tbody>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/">/en/ai-roi/</a></td>
+<td data-label="Exact text"><q>The cost model is wrong. Tool licenses are 10\u201320% of real cost. Inference at scale, integration,</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “The cost model is wrong. Tool licenses are 10–20% of real cost. Inference at scale, integration,”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/">/en/ai-roi/</a></td>
+<td data-label="Exact text"><q>Productivity gains \u2260 ROI. A developer who writes code 40% faster does not ship</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “Productivity gains ≠ ROI. A developer who writes code 40% faster does not ship”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/">/en/ai-roi/</a></td>
+<td data-label="Exact text"><q>Why most enterprise AI doesn\u2019t pay back</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “Why most enterprise AI doesn’t pay back”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/">/en/ai-roi/</a></td>
+<td data-label="Exact text"><q>and the use case turned out to need accuracy the model can\u2019t reliably hit. Nobody updates the business case. The</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “and the use case turned out to need accuracy the model can’t reliably hit. Nobody updates the business case. The”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/">/en/ai-roi/</a></td>
+<td data-label="Exact text"><q>without anyone noticing. Together they account for the 3\u20135x cost underestimate we see in field data.</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “without anyone noticing. Together they account for the 3–5x cost underestimate we see in field data.”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></td>
+<td data-label="Exact text"><q>Adoption rate (0\u20131)</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “Adoption rate (0–1)”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></td>
+<td data-label="Exact text"><q>Default 60%. Developer tools often hit 75\u201385%; general knowledge workers 35\u201360%.</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “Default 60%. Developer tools often hit 75–85%; general knowledge workers 35–60%.”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></td>
+<td data-label="Exact text"><q>Productivity capture rate (0\u20131)</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “Productivity capture rate (0–1)”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></td>
+<td data-label="Exact text"><q>above runs. Use them to sense-check whether your scenario\u2019s output is in a plausible range. They also work as the</q><small>Raw escape code</small></td>
+<td data-label="Suggested fix">Show the real character: “above runs. Use them to sense-check whether your scenario’s output is in a plausible range. They also work as the”</td>
+<td data-label="Severity"><span class="sev high">High</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></td>
+<td data-label="Exact text"><q>output is in a plausible range. They also work as the SEO-indexable fallback when JavaScript is disabled.</q><small>Internal note</small></td>
+<td data-label="Suggested fix">Remove the note, or reword it for readers.</td>
+<td data-label="Severity"><span class="sev medium">Medium</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></td>
+<td data-label="Exact text"><q>These salary reports are built on firsthand hiring experience</q><small>Found by hand</small><small>This author bio is about salary reports, but the page is an AI ROI calculator.</small></td>
+<td data-label="Suggested fix">Use the author bio from the AI ROI guide.</td>
+<td data-label="Severity"><span class="sev medium">Medium</span></td>
+</tr>
+<tr>
+<td data-label="Page"><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></td>
+<td data-label="Exact text"><q>1 months</q><small>Grammar, appears 3 times</small></td>
+<td data-label="Suggested fix">Use the singular: “1 month”</td>
+<td data-label="Severity"><span class="sev low">Low</span></td>
+</tr>
+</tbody>
+</table>
+<details><summary>See all 22 pages we checked</summary>
+<ul><li><a href="https://ctaio.dev/en/ai-roi/">/en/ai-roi/</a></li><li><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></li><li><a href="https://ctaio.dev/en/">/en/</a></li><li><a href="https://ctaio.dev/en/agentic-ai/hermes-agent-setup/">/en/agentic-ai/hermes-agent-setup/</a></li><li><a href="https://ctaio.dev/en/ai-certifications/openai-certification/">/en/ai-certifications/openai-certification/</a></li><li><a href="https://ctaio.dev/en/ai-infrastructure/largest-ai-data-centers/">/en/ai-infrastructure/largest-ai-data-centers/</a></li><li><a href="https://ctaio.dev/en/ai-roi/frontier-model-access-cost/">/en/ai-roi/frontier-model-access-cost/</a></li><li><a href="https://ctaio.dev/en/ai-team-design/center-of-excellence/">/en/ai-team-design/center-of-excellence/</a></li><li><a href="https://ctaio.dev/en/ai/education/conferences/ai-marketing/">/en/ai/education/conferences/ai-marketing/</a></li><li><a href="https://ctaio.dev/en/c-suite/chief-digital-officer-vs-chief-transformation-officer/">/en/c-suite/chief-digital-officer-vs-chief-transformation-officer/</a></li><li><a href="https://ctaio.dev/en/chief-ai-officer/ai-readiness-audit/">/en/chief-ai-officer/ai-readiness-audit/</a></li><li><a href="https://ctaio.dev/en/cto-management/first-90-days/">/en/cto-management/first-90-days/</a></li><li><a href="https://ctaio.dev/en/fractional-cto/cost/">/en/fractional-cto/cost/</a></li><li><a href="https://ctaio.dev/en/guides/technical-debt-ai-era/">/en/guides/technical-debt-ai-era/</a></li><li><a href="https://ctaio.dev/en/job-portals/best-for-startups/">/en/job-portals/best-for-startups/</a></li><li><a href="https://ctaio.dev/en/jobs/hybrid/">/en/jobs/hybrid/</a></li><li><a href="https://ctaio.dev/en/labs/agentic-orchestration/compare/langsmith-vs-helicone-vs-phoenix-vs-langfuse/">/en/labs/agentic-orchestration/compare/langsmith-vs-helicone-vs-phoenix-vs-langfuse/</a></li><li><a href="https://ctaio.dev/en/labs/my-ai-clone/voice-cloning/">/en/labs/my-ai-clone/voice-cloning/</a></li><li><a href="https://ctaio.dev/en/operating-model/">/en/operating-model/</a></li><li><a href="https://ctaio.dev/en/salary/amazon-agi-salary/">/en/salary/amazon-agi-salary/</a></li><li><a href="https://ctaio.dev/en/salary/head-of-engineering-salary/">/en/salary/head-of-engineering-salary/</a></li><li><a href="https://ctaio.dev/en/second-brain/second-brain-method-ai/">/en/second-brain/second-brain-method-ai/</a></li></ul></details>
+
+<p class="note">Checked on 24 December 2026. We read the text each page is served with, so anything that only appears after a script runs is not covered.</p>
+</main>
+</body>
+</html>
