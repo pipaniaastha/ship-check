@@ -25,7 +25,8 @@ td { overflow-wrap: anywhere; }
 td:first-child { width: 24%; } td:nth-child(2) { width: 36%; }
 q { quotes: none; font-family: ui-monospace, Consolas, monospace; font-size: .92rem; }
 small { display: block; margin-top: 4px; color: var(--soft); }
-.sev { font-weight: 700; } .high { color: var(--orange); } .medium { color: #ffd08a; } .low { color: var(--soft); }
+.tip { margin-top: 10px; color: var(--text); }
+.sev { font-weight: 700; white-space: nowrap; } .high { color: var(--orange); } .medium { color: #ffd08a; } .low { color: var(--soft); }
 details { margin-top: 28px; } summary { cursor: pointer; } li { margin: 4px 0; }
 .note { margin-top: 28px; font-size: .92rem; }
 @media (max-width: 700px) {
@@ -42,7 +43,8 @@ details { margin-top: 28px; } summary { cursor: pointer; } li { margin: 4px 0; }
 <body>
 <main>
 <h1>Ship Check</h1>
-<p>Good pages pick up little mistakes on the way out the door. Here is what we spotted, and how to tidy each one up.</p>
+<p>Good pages pick up little mistakes on the way out the door. Here is what we spotted on pages from ctaio.dev, and how to tidy each one up.</p>
+<p class="tip">All 9 broken codes look like the same escaping bug, so one fix may clear them all.</p>
 <dl class="totals">
 <div><dt>pages checked</dt><dd>22</dd></div>
 <div><dt>issues found</dt><dd>12</dd></div>
@@ -129,6 +131,7 @@ details { margin-top: 28px; } summary { cursor: pointer; } li { margin: 4px 0; }
 <ul><li><a href="https://ctaio.dev/en/ai-roi/">/en/ai-roi/</a></li><li><a href="https://ctaio.dev/en/ai-roi/calculator/">/en/ai-roi/calculator/</a></li><li><a href="https://ctaio.dev/en/">/en/</a></li><li><a href="https://ctaio.dev/en/agentic-ai/hermes-agent-setup/">/en/agentic-ai/hermes-agent-setup/</a></li><li><a href="https://ctaio.dev/en/ai-certifications/openai-certification/">/en/ai-certifications/openai-certification/</a></li><li><a href="https://ctaio.dev/en/ai-infrastructure/largest-ai-data-centers/">/en/ai-infrastructure/largest-ai-data-centers/</a></li><li><a href="https://ctaio.dev/en/ai-roi/frontier-model-access-cost/">/en/ai-roi/frontier-model-access-cost/</a></li><li><a href="https://ctaio.dev/en/ai-team-design/center-of-excellence/">/en/ai-team-design/center-of-excellence/</a></li><li><a href="https://ctaio.dev/en/ai/education/conferences/ai-marketing/">/en/ai/education/conferences/ai-marketing/</a></li><li><a href="https://ctaio.dev/en/c-suite/chief-digital-officer-vs-chief-transformation-officer/">/en/c-suite/chief-digital-officer-vs-chief-transformation-officer/</a></li><li><a href="https://ctaio.dev/en/chief-ai-officer/ai-readiness-audit/">/en/chief-ai-officer/ai-readiness-audit/</a></li><li><a href="https://ctaio.dev/en/cto-management/first-90-days/">/en/cto-management/first-90-days/</a></li><li><a href="https://ctaio.dev/en/fractional-cto/cost/">/en/fractional-cto/cost/</a></li><li><a href="https://ctaio.dev/en/guides/technical-debt-ai-era/">/en/guides/technical-debt-ai-era/</a></li><li><a href="https://ctaio.dev/en/job-portals/best-for-startups/">/en/job-portals/best-for-startups/</a></li><li><a href="https://ctaio.dev/en/jobs/hybrid/">/en/jobs/hybrid/</a></li><li><a href="https://ctaio.dev/en/labs/agentic-orchestration/compare/langsmith-vs-helicone-vs-phoenix-vs-langfuse/">/en/labs/agentic-orchestration/compare/langsmith-vs-helicone-vs-phoenix-vs-langfuse/</a></li><li><a href="https://ctaio.dev/en/labs/my-ai-clone/voice-cloning/">/en/labs/my-ai-clone/voice-cloning/</a></li><li><a href="https://ctaio.dev/en/operating-model/">/en/operating-model/</a></li><li><a href="https://ctaio.dev/en/salary/amazon-agi-salary/">/en/salary/amazon-agi-salary/</a></li><li><a href="https://ctaio.dev/en/salary/head-of-engineering-salary/">/en/salary/head-of-engineering-salary/</a></li><li><a href="https://ctaio.dev/en/second-brain/second-brain-method-ai/">/en/second-brain/second-brain-method-ai/</a></li></ul></details>
 
 <p class="note">Checked on 24 December 2026. We read the text each page is served with, so anything that only appears after a script runs is not covered.</p>
+<p class="note"><a href="https://github.com/pipaniaastha/ship-check">See Ship Check on GitHub</a></p>
 </main>
 </body>
 </html>

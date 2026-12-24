@@ -15,6 +15,7 @@ import { pathToFileURL } from 'node:url';
 const ORIGIN = 'https://ctaio.dev';
 const FIRST = [`${ORIGIN}/en/ai-roi/`, `${ORIGIN}/en/ai-roi/calculator/`];
 const EXTRA = 20;
+const REPO = 'https://github.com/pipaniaastha/ship-check';
 const AGENT = 'ShipCheck';
 const DATA = new URL('findings.json', import.meta.url);
 const PAGE = new URL('index.html', import.meta.url);
@@ -220,6 +221,7 @@ const RANK = { High: 0, Medium: 1, Low: 2 };
 function render({ checkedAt, pages, skipped, findings }) {
   const live = findings.filter(f => !f.falseAlarm).sort((a, b) => RANK[a.severity] - RANK[b.severity]);
   const n = live.length;
+  const codes = live.filter(f => f.type === 'Raw escape code').length;
   const affected = new Set(live.map(f => f.url)).size;
   const date = new Date(checkedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   const rows = live.map(f => `<tr>
@@ -255,7 +257,8 @@ td { overflow-wrap: anywhere; }
 td:first-child { width: 24%; } td:nth-child(2) { width: 36%; }
 q { quotes: none; font-family: ui-monospace, Consolas, monospace; font-size: .92rem; }
 small { display: block; margin-top: 4px; color: var(--soft); }
-.sev { font-weight: 700; } .high { color: var(--orange); } .medium { color: #ffd08a; } .low { color: var(--soft); }
+.tip { margin-top: 10px; color: var(--text); }
+.sev { font-weight: 700; white-space: nowrap; } .high { color: var(--orange); } .medium { color: #ffd08a; } .low { color: var(--soft); }
 details { margin-top: 28px; } summary { cursor: pointer; } li { margin: 4px 0; }
 .note { margin-top: 28px; font-size: .92rem; }
 @media (max-width: 700px) {
@@ -272,7 +275,8 @@ details { margin-top: 28px; } summary { cursor: pointer; } li { margin: 4px 0; }
 <body>
 <main>
 <h1>Ship Check</h1>
-<p>${n ? 'Good pages pick up little mistakes on the way out the door. Here is what we spotted, and how to tidy each one up.' : 'Nothing to tidy up here. Nice work!'}</p>
+<p>${n ? 'Good pages pick up little mistakes on the way out the door. Here is what we spotted on pages from ctaio.dev, and how to tidy each one up.' : 'Nothing to tidy up on these pages from ctaio.dev. Nice work!'}</p>
+${codes > 1 ? `<p class="tip">All ${codes} broken codes look like the same escaping bug, so one fix may clear them all.</p>` : ''}
 <dl class="totals">
 <div><dt>pages checked</dt><dd>${pages.length}</dd></div>
 <div><dt>${n === 1 ? 'issue' : 'issues'} found</dt><dd>${n}</dd></div>
@@ -288,6 +292,7 @@ ${rows}
 <ul>${pages.map(u => `<li><a href="${esc(u)}">${esc(path(u))}</a></li>`).join('')}</ul></details>
 ${skipped.length ? `<details><summary>Pages we could not check (${skipped.length})</summary><ul>${skipped.map(s => `<li>${esc(path(s.url))}: ${esc(s.reason)}</li>`).join('')}</ul></details>` : ''}
 <p class="note">Checked on ${date}. We read the text each page is served with, so anything that only appears after a script runs is not covered.</p>
+<p class="note"><a href="${REPO}">See Ship Check on GitHub</a></p>
 </main>
 </body>
 </html>
